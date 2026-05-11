@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #0f0f0f;
+  color: #e8e8e8;
+  width: 320px;
+  min-height: 200px;
+}
+
+.container {
+  padding: 18px 20px 14px;
+}
+
+/* ── Header ── */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: -0.3px;
+}
+
+.subtitle {
+  display: block;
+  font-size: 11px;
+  color: #888;
+  margin-top: 1px;
+}
+
+.divider {
+  height: 1px;
+  background: #222;
+  margin-bottom: 16px;
+}
+
+/* ── Toggle rows ── */
+.toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #1a1a1a;
+  border: 1px solid #262626;
+  border-radius: 12px;
+  padding: 12px 14px;
+  transition: border-color 0.2s;
+}
+
+.toggle-row:hover {
+  border-color: #333;
+}
+
+.toggle-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  flex: 1;
+}
+
+.toggle-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: #f0f0f0;
+}
+
+.toggle-desc {
+  font-size: 11px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* ── Toggle switch ── */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background-color: #333;
+  border-radius: 24px;
+  cursor: pointer;
+  transition: background-color 0.25s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  top: 3px;
+  background: #888;
+  border-radius: 50%;
+  transition: transform 0.25s, background-color 0.25s;
+}
+
+input:checked + .slider {
+  background-color: #1db954;
+}
+
+input:checked + .slider::before {
+  transform: translateX(20px);
+  background-color: #ffffff;
+}
+
+input:not(:checked) + .slider::before {
+  background-color: #555;
+}
+
+/* ── Footer ── */
+.footer {
+  margin-top: 14px;
+  text-align: center;
+}
+
+.status {
+  font-size: 10px;
+  color: #444;
+  letter-spacing: 0.5px;
+}
